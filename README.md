@@ -143,7 +143,7 @@ Through this project, I strengthened my understanding of:
 
 ## ⭐ About OIBSIP
 
-This repository contains project work completed during the **Oasis Infobyte Internship Program**.
+This repository contains project work completed during the **Oasis Infobyte Internship Program**
 
 The projects are created for **learning, practical experience, internship evaluation, and portfolio development**.
 
