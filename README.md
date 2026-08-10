@@ -89,20 +89,16 @@ All visualization files are available in the `images` folder.
 ```text
 DataScience-Task1-IrisFlowerClassification/
 │
-├── images/
-│   ├── pairplot.png
-│   ├── logistic_confusion_matrix.png
-│   ├── random_forest_confusion_matrix.png
-│   └── model_accuracy_comparison.png
-│
 ├── Iris_Flower_Classification.ipynb
 ├── README.md
 └── requirements.txt
 ```
 
+The visualization files are stored in the repository's `images` folder.
+
 #### 🔗 View Project
 
-[Iris Flower Classification](./DataScience-Task1-IrisFlowerClassification)
+👉 [Iris Flower Classification](./DataScience-Task1-IrisFlowerClassification)
 
 ---
 
@@ -128,13 +124,13 @@ Through this project, I strengthened my understanding of:
 
 **Simran Bhasin**
 
-📧 Email: simranbhasin310@gmail.com
+📧 Email: [simranbhasin310@gmail.com](mailto:simranbhasin310@gmail.com)
 
-💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310
+💼 LinkedIn: [linkedin.com/in/simranbhasin310](https://www.linkedin.com/in/simranbhasin310)
 
-🐙 GitHub: https://github.com/simranbhasin310
+🐙 GitHub: [github.com/simranbhasin310](https://github.com/simranbhasin310)
 
-🌐 Portfolio: https://github.com/simranbhasin310/SimranBhasin310.github.io
+🌐 Portfolio: [Simran Bhasin Portfolio](https://github.com/simranbhasin310/SimranBhasin310.github.io)
 
 ---
 
