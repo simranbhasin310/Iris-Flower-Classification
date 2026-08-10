@@ -293,8 +293,11 @@ This project helped strengthen understanding of:
 **Simran Bhasin**
 
 📧 Email: simranbhasin310@gmail.com
+
 💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310
+
 🐙 GitHub: https://github.com/simranbhasin310
+
 🌐 Portfolio: https://github.com/simranbhasin310/SimranBhasin310.github.io
 
 ---
