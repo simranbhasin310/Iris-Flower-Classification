@@ -1,8 +1,8 @@
 # 🌸 OIBSIP – Data Science Internship Projects
 
-This repository contains my **Data Science projects completed as part of the Oasis Infobyte Internship Program (OIBSIP)**.
+Welcome to my **Oasis Infobyte Internship Program (OIBSIP)** repository.
 
-The projects demonstrate practical skills in **Python, Data Analysis, Data Visualization, Machine Learning, and Model Evaluation**.
+This repository contains my Data Science internship projects, demonstrating practical skills in **Python, Data Analysis, Data Visualization, Machine Learning, and Model Evaluation**.
 
 ---
 
@@ -10,14 +10,26 @@ The projects demonstrate practical skills in **Python, Data Analysis, Data Visua
 
 ### 🌸 Data Science Task 1 – Iris Flower Classification
 
-A Machine Learning classification project that predicts Iris flower species using sepal and petal measurements.
+A Machine Learning classification project that predicts the species of Iris flowers based on sepal and petal measurements.
 
-**Dataset:** Iris Dataset
-**Problem Type:** Multi-class Classification
-**Best Model:** Logistic Regression
-**Accuracy:** **96.67%**
+#### 🎯 Project Objective
 
-### 🛠️ Technologies Used
+The objective of this project is to build and evaluate Machine Learning classification models that can accurately classify Iris flowers into three species:
+
+* Setosa
+* Versicolor
+* Virginica
+
+#### 📊 Dataset
+
+* **Dataset:** Iris Dataset
+* **Observations:** 150
+* **Features:** 4 numerical features
+* **Target Classes:** 3
+* **Training Samples:** 120
+* **Testing Samples:** 30
+
+#### 🛠️ Technologies Used
 
 * Python
 * Pandas
@@ -27,21 +39,27 @@ A Machine Learning classification project that predicts Iris flower species usin
 * Scikit-learn
 * Jupyter Notebook
 
-### 📊 Models Implemented
+#### 🤖 Machine Learning Models
+
+The following classification models were implemented:
 
 * Logistic Regression
 * Random Forest Classifier
 
-### 🏆 Model Performance
+#### 🏆 Model Performance
 
 | Model               |   Accuracy |
 | ------------------- | ---------: |
 | Logistic Regression | **96.67%** |
 | Random Forest       | **90.00%** |
 
-Logistic Regression achieved the highest accuracy and was selected as the best-performing model.
+**Logistic Regression** achieved the highest accuracy of **96.67%** and was selected as the best-performing model.
 
-### 📈 Project Includes
+The model correctly classified **29 out of 30 test samples**.
+
+#### 🔍 Key Analysis
+
+The project includes:
 
 * Data Cleaning
 * Exploratory Data Analysis (EDA)
@@ -49,36 +67,60 @@ Logistic Regression achieved the highest accuracy and was selected as the best-p
 * Train-Test Split
 * Machine Learning Model Training
 * Model Evaluation
+* Accuracy Comparison
 * Confusion Matrix Analysis
-* Model Comparison
 * Feature Selection
 
-### 📁 Project Files
+Based on the analysis, **Petal Length** and **Petal Width** were identified as the most discriminative features for distinguishing the Iris species.
 
-```text
-DataScience-Task1-IrisFlowerClassification/
-│
-├── Iris_Flower_Classification.ipynb
-├── README.md
-└── requirements.txt
-```
+#### 📈 Project Visualizations
 
-### 🔗 View Project
-
-👉 [Iris Flower Classification](./DataScience-Task1-IrisFlowerClassification)
-
----
-
-## 📊 Visualizations
-
-The project includes:
+The project contains the following visualizations:
 
 * Iris Feature Pairplot
 * Logistic Regression Confusion Matrix
 * Random Forest Confusion Matrix
 * Model Accuracy Comparison
 
-All visualizations are available in the [`images`](./images) folder.
+All visualization files are available in the `images` folder.
+
+#### 📁 Project Structure
+
+```text
+DataScience-Task1-IrisFlowerClassification/
+│
+├── images/
+│   ├── pairplot.png
+│   ├── logistic_confusion_matrix.png
+│   ├── random_forest_confusion_matrix.png
+│   └── model_accuracy_comparison.png
+│
+├── Iris_Flower_Classification.ipynb
+├── README.md
+└── requirements.txt
+```
+
+#### 🔗 View Project
+
+[Iris Flower Classification](./DataScience-Task1-IrisFlowerClassification)
+
+---
+
+## 📚 Learning Outcomes
+
+Through this project, I strengthened my understanding of:
+
+* Machine Learning classification workflows
+* Exploratory Data Analysis
+* Data Visualization
+* Train-Test Splitting
+* Classification Algorithms
+* Model Evaluation
+* Confusion Matrix Interpretation
+* Model Comparison
+* Feature Selection
+* Python Programming
+* Scikit-learn
 
 ---
 
@@ -94,6 +136,7 @@ All visualizations are available in the [`images`](./images) folder.
 
 🌐 Portfolio: https://github.com/simranbhasin310/SimranBhasin310.github.io
 
+---
 
 ## ⭐ About OIBSIP
 
