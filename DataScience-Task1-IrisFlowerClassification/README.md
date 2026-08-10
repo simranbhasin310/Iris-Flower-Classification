@@ -6,14 +6,14 @@ A Machine Learning classification project that predicts Iris flower species base
 
 ## 📌 Project Overview
 
-The Iris dataset contains measurements of Iris flowers belonging to three different species: Setosa, Versicolor, and Virginica.
+The Iris dataset contains measurements of Iris flowers belonging to three different species: **Setosa, Versicolor, and Virginica**.
 
 This project applies Machine Learning classification algorithms to predict the species of an Iris flower using four numerical features:
 
-- Sepal Length
-- Sepal Width
-- Petal Length
-- Petal Width
+* Sepal Length
+* Sepal Width
+* Petal Length
+* Petal Width
 
 The project demonstrates a complete Machine Learning workflow, from data exploration and visualization to model evaluation and selection of the best-performing model.
 
@@ -21,29 +21,29 @@ The project demonstrates a complete Machine Learning workflow, from data explora
 
 ## 🎯 Objectives
 
-- Explore and understand the Iris dataset
-- Perform Exploratory Data Analysis (EDA)
-- Analyze feature relationships and class distribution
-- Visualize the dataset using meaningful plots
-- Split the dataset into training and testing sets
-- Train classification models
-- Evaluate model performance
-- Compare Logistic Regression and Random Forest
-- Analyze confusion matrices
-- Identify the most discriminative features
-- Select the best-performing model
+* Explore and understand the Iris dataset
+* Perform Exploratory Data Analysis (EDA)
+* Analyze feature relationships and class distribution
+* Visualize the dataset using meaningful plots
+* Split the dataset into training and testing sets
+* Train classification models
+* Evaluate model performance
+* Compare Logistic Regression and Random Forest
+* Analyze confusion matrices
+* Identify the most discriminative features
+* Select the best-performing model
 
 ---
 
 ## 🛠️ Technologies Used
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-learn
+* Jupyter Notebook
 
 ---
 
@@ -69,31 +69,31 @@ DataScience-Task1-IrisFlowerClassification/
 
 ### 1. Dataset Understanding
 
-- Loaded the Iris dataset
-- Examined dataset structure and dimensions
-- Identified input features and target variable
-- Checked class distribution
+* Loaded the Iris dataset
+* Examined dataset structure and dimensions
+* Identified input features and target variable
+* Checked class distribution
 
 ### 2. Data Cleaning
 
-- Checked for missing values
-- Examined statistical summaries
-- Verified the dataset structure
-- Confirmed balanced class distribution
+* Checked for missing values
+* Examined statistical summaries
+* Verified the dataset structure
+* Confirmed balanced class distribution
 
 ### 3. Exploratory Data Analysis (EDA)
 
-- Analyzed feature distributions
-- Examined relationships between features
-- Studied class separation
-- Created pairplot visualization
+* Analyzed feature distributions
+* Examined relationships between features
+* Studied class separation
+* Created pairplot visualization
 
 ### 4. Train-Test Split
 
 The dataset was divided into:
 
-- **80% Training Data** – 120 samples
-- **20% Testing Data** – 30 samples
+* **80% Training Data** – 120 samples
+* **20% Testing Data** – 30 samples
 
 The split used `random_state=42` and stratification to maintain the class distribution.
 
@@ -101,18 +101,18 @@ The split used `random_state=42` and stratification to maintain the class distri
 
 Two classification algorithms were implemented:
 
-- Logistic Regression
-- Random Forest Classifier
+* Logistic Regression
+* Random Forest Classifier
 
 ### 6. Model Evaluation
 
 The models were evaluated using:
 
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
+* Accuracy
+* Precision
+* Recall
+* F1-score
+* Confusion Matrix
 
 ---
 
@@ -130,10 +130,10 @@ Random Forest was implemented using multiple decision trees to classify the Iris
 
 ## 📈 Model Performance
 
-| Model | Accuracy |
-|---|---:|
+| Model               |   Accuracy |
+| ------------------- | ---------: |
 | Logistic Regression | **96.67%** |
-| Random Forest | **90.00%** |
+| Random Forest       | **90.00%** |
 
 ### 🏆 Best Model
 
@@ -141,24 +141,32 @@ Random Forest was implemented using multiple decision trees to classify the Iris
 
 The model correctly classified **29 out of 30 test samples** and was selected as the best-performing model for this project.
 
+### Model Accuracy Comparison
+
+![Model Accuracy Comparison](images/model_accuracy_comparison.png)
+
 ---
 
 ## 🔍 Confusion Matrix Analysis
 
 ### Logistic Regression
 
-- All 10 Setosa samples were correctly classified.
-- 9 out of 10 Versicolor samples were correctly classified.
-- 1 Versicolor sample was incorrectly classified as Virginica.
-- All 10 Virginica samples were correctly classified.
+* All 10 Setosa samples were correctly classified.
+* 9 out of 10 Versicolor samples were correctly classified.
+* 1 Versicolor sample was incorrectly classified as Virginica.
+* All 10 Virginica samples were correctly classified.
+
+![Logistic Regression Confusion Matrix](images/logistic_confusion_matrix.png)
 
 ### Random Forest
 
-- All 10 Setosa samples were correctly classified.
-- 9 out of 10 Versicolor samples were correctly classified.
-- 1 Versicolor sample was incorrectly classified as Virginica.
-- 8 out of 10 Virginica samples were correctly classified.
-- 2 Virginica samples were incorrectly classified as Versicolor.
+* All 10 Setosa samples were correctly classified.
+* 9 out of 10 Versicolor samples were correctly classified.
+* 1 Versicolor sample was incorrectly classified as Virginica.
+* 8 out of 10 Virginica samples were correctly classified.
+* 2 Virginica samples were incorrectly classified as Versicolor.
+
+![Random Forest Confusion Matrix](images/random_forest_confusion_matrix.png)
 
 ---
 
@@ -170,29 +178,11 @@ Setosa showed clear separation from Versicolor and Virginica based on petal meas
 
 Therefore, **Petal Length and Petal Width** were identified as the most important features for Iris flower classification.
 
----
-
-## 📷 Project Visualizations
-
-The project includes the following visualizations:
-
 ### Iris Feature Pairplot
 
-Shows the relationships between the different Iris features and the separation between flower species.
+The pairplot shows the relationships between the different Iris features and the separation between flower species.
 
-### Logistic Regression Confusion Matrix
-
-Shows the correct and incorrect predictions made by the Logistic Regression model.
-
-### Random Forest Confusion Matrix
-
-Shows the correct and incorrect predictions made by the Random Forest model.
-
-### Model Accuracy Comparison
-
-Compares the accuracy of Logistic Regression and Random Forest.
-
-All visualization files are available in the `images` folder.
+![Iris Feature Pairplot](images/pairplot.png)
 
 ---
 
@@ -247,15 +237,15 @@ jupyter
 
 The Iris dataset contains:
 
-- **150 observations**
-- **4 numerical features**
-- **3 target classes**
+* **150 observations**
+* **4 numerical features**
+* **3 target classes**
 
 ### Classes
 
-- Setosa
-- Versicolor
-- Virginica
+* Setosa
+* Versicolor
+* Virginica
 
 Each class contains 50 observations, making the dataset perfectly balanced.
 
@@ -263,19 +253,19 @@ Each class contains 50 observations, making the dataset perfectly balanced.
 
 ## 💡 Skills Demonstrated
 
-- Data Cleaning
-- Data Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Visualization
-- Machine Learning Classification
-- Model Evaluation
-- Confusion Matrix Analysis
-- Model Comparison
-- Feature Selection
-- Python Programming
-- Pandas Data Manipulation
-- Scikit-learn
-- Data Interpretation
+* Data Cleaning
+* Data Preprocessing
+* Exploratory Data Analysis (EDA)
+* Data Visualization
+* Machine Learning Classification
+* Model Evaluation
+* Confusion Matrix Analysis
+* Model Comparison
+* Feature Selection
+* Python Programming
+* Pandas Data Manipulation
+* Scikit-learn
+* Data Interpretation
 
 ---
 
@@ -283,15 +273,15 @@ Each class contains 50 observations, making the dataset perfectly balanced.
 
 This project helped strengthen understanding of:
 
-- Machine Learning classification workflows
-- Exploratory Data Analysis
-- Data visualization techniques
-- Train-test splitting
-- Classification model training
-- Model evaluation metrics
-- Confusion matrix interpretation
-- Feature selection
-- Model comparison and selection
+* Machine Learning classification workflows
+* Exploratory Data Analysis
+* Data visualization techniques
+* Train-test splitting
+* Classification model training
+* Model evaluation metrics
+* Confusion matrix interpretation
+* Feature selection
+* Model comparison and selection
 
 ---
 
@@ -300,7 +290,7 @@ This project helped strengthen understanding of:
 **Simran Bhasin**
 
 📧 Email: simranbhasin310@gmail.com
-💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310 
+💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310
 🐙 GitHub: https://github.com/simranbhasin310
 🌐 Portfolio: https://github.com/simranbhasin310/SimranBhasin310.github.io
 
