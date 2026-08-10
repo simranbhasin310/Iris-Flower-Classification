@@ -50,7 +50,12 @@ The project demonstrates a complete Machine Learning workflow, from data explora
 ## 📂 Project Structure
 
 ```text
-DataScience-Task1-IrisFlowerClassification/
+OIBSIP/
+│
+├── DataScience-Task1-IrisFlowerClassification/
+│   ├── Iris_Flower_Classification.ipynb
+│   ├── README.md
+│   └── requirements.txt
 │
 ├── images/
 │   ├── pairplot.png
@@ -58,9 +63,7 @@ DataScience-Task1-IrisFlowerClassification/
 │   ├── random_forest_confusion_matrix.png
 │   └── model_accuracy_comparison.png
 │
-├── Iris_Flower_Classification.ipynb
-├── README.md
-└── requirements.txt
+└── README.md
 ```
 
 ---
@@ -143,7 +146,7 @@ The model correctly classified **29 out of 30 test samples** and was selected as
 
 ### Model Accuracy Comparison
 
-![Model Accuracy Comparison](images/model_accuracy_comparison.png)
+![Model Accuracy Comparison](../images/model_accuracy_comparison.png)
 
 ---
 
@@ -156,7 +159,7 @@ The model correctly classified **29 out of 30 test samples** and was selected as
 * 1 Versicolor sample was incorrectly classified as Virginica.
 * All 10 Virginica samples were correctly classified.
 
-![Logistic Regression Confusion Matrix](images/logistic_confusion_matrix.png)
+![Logistic Regression Confusion Matrix](../images/logistic_confusion_matrix.png)
 
 ### Random Forest
 
@@ -166,7 +169,7 @@ The model correctly classified **29 out of 30 test samples** and was selected as
 * 8 out of 10 Virginica samples were correctly classified.
 * 2 Virginica samples were incorrectly classified as Versicolor.
 
-![Random Forest Confusion Matrix](images/random_forest_confusion_matrix.png)
+![Random Forest Confusion Matrix](../images/random_forest_confusion_matrix.png)
 
 ---
 
@@ -182,7 +185,7 @@ Therefore, **Petal Length and Petal Width** were identified as the most importan
 
 The pairplot shows the relationships between the different Iris features and the separation between flower species.
 
-![Iris Feature Pairplot](images/pairplot.png)
+![Iris Feature Pairplot](../images/pairplot.png)
 
 ---
 
@@ -289,7 +292,7 @@ This project helped strengthen understanding of:
 
 **Simran Bhasin**
 
-📧 Email: simranbhasin310@gmail.com
+📧 Email: [simranbhasin310@gmail.com](mailto:simranbhasin310@gmail.com)
 💼 LinkedIn: https://www.linkedin.com/in/simranbhasin310
 🐙 GitHub: https://github.com/simranbhasin310
 🌐 Portfolio: https://github.com/simranbhasin310/SimranBhasin310.github.io
