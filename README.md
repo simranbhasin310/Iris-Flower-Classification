@@ -48,12 +48,14 @@ The following classification models were implemented:
 
 ### 🏆 Model Performance
 
-| Model               |   Accuracy |
-| :------------------ | ---------: |
-| Logistic Regression | **96.67%** |
-| Random Forest       | **90.00%** |
+The implemented models achieved the following accuracy:
 
-**Logistic Regression** achieved the highest accuracy of **96.67%** and was selected as the best-performing model.
+* **Logistic Regression:** 96.67%
+* **Random Forest:** 90.00%
+
+🏆 **Best Model: Logistic Regression**
+
+Logistic Regression achieved the highest accuracy of **96.67%** and was selected as the best-performing model.
 
 The model correctly classified **29 out of 30 test samples**.
 
