@@ -77,14 +77,24 @@ Based on the analysis, **Petal Length** and **Petal Width** were identified as t
 
 ### 📈 Project Visualizations
 
-The project contains the following visualizations:
+The project includes the following visualizations:
 
-* Iris Feature Pairplot
-* Logistic Regression Confusion Matrix
-* Random Forest Confusion Matrix
-* Model Accuracy Comparison
+#### 🔹 Iris Feature Pairplot
 
-All visualization files are available in the `images` folder.
+![Iris Feature Pairplot](./images/pairplot.png)
+
+#### 🔹 Logistic Regression Confusion Matrix
+
+![Logistic Regression Confusion Matrix](./images/logistic_confusion_matrix.png)
+
+#### 🔹 Random Forest Confusion Matrix
+
+![Random Forest Confusion Matrix](./images/random_forest_confusion_matrix.png)
+
+#### 🔹 Model Accuracy Comparison
+
+![Model Accuracy Comparison](./images/model_accuracy_comparison.png)
+
 
 ### 📁 Project Structure
 
