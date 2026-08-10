@@ -12,7 +12,7 @@ This repository contains my Data Science internship projects, demonstrating prac
 
 A Machine Learning classification project that predicts the species of Iris flowers based on sepal and petal measurements.
 
-#### 🎯 Project Objective
+### 🎯 Project Objective
 
 The objective of this project is to build and evaluate Machine Learning classification models that can accurately classify Iris flowers into three species:
 
@@ -20,7 +20,7 @@ The objective of this project is to build and evaluate Machine Learning classifi
 * Versicolor
 * Virginica
 
-#### 📊 Dataset
+### 📊 Dataset
 
 * **Dataset:** Iris Dataset
 * **Observations:** 150
@@ -29,7 +29,7 @@ The objective of this project is to build and evaluate Machine Learning classifi
 * **Training Samples:** 120
 * **Testing Samples:** 30
 
-#### 🛠️ Technologies Used
+### 🛠️ Technologies Used
 
 * Python
 * Pandas
@@ -39,14 +39,14 @@ The objective of this project is to build and evaluate Machine Learning classifi
 * Scikit-learn
 * Jupyter Notebook
 
-#### 🤖 Machine Learning Models
+### 🤖 Machine Learning Models
 
 The following classification models were implemented:
 
 * Logistic Regression
 * Random Forest Classifier
 
-#### 🏆 Model Performance
+### 🏆 Model Performance
 
 | Model               |   Accuracy |
 | ------------------- | ---------: |
@@ -57,7 +57,7 @@ The following classification models were implemented:
 
 The model correctly classified **29 out of 30 test samples**.
 
-#### 🔍 Key Analysis
+### 🔍 Key Analysis
 
 The project includes:
 
@@ -73,7 +73,7 @@ The project includes:
 
 Based on the analysis, **Petal Length** and **Petal Width** were identified as the most discriminative features for distinguishing the Iris species.
 
-#### 📈 Project Visualizations
+### 📈 Project Visualizations
 
 The project contains the following visualizations:
 
@@ -84,19 +84,26 @@ The project contains the following visualizations:
 
 All visualization files are available in the `images` folder.
 
-#### 📁 Project Structure
+### 📁 Project Structure
 
 ```text
-DataScience-Task1-IrisFlowerClassification/
+OIBSIP/
 │
-├── Iris_Flower_Classification.ipynb
-├── README.md
-└── requirements.txt
+├── DataScience-Task1-IrisFlowerClassification/
+│   ├── Iris_Flower_Classification.ipynb
+│   ├── README.md
+│   └── requirements.txt
+│
+├── images/
+│   ├── pairplot.png
+│   ├── logistic_confusion_matrix.png
+│   ├── random_forest_confusion_matrix.png
+│   └── model_accuracy_comparison.png
+│
+└── README.md
 ```
 
-The visualization files are stored in the repository's `images` folder.
-
-#### 🔗 View Project
+### 🔗 View Project
 
 👉 [Iris Flower Classification](./DataScience-Task1-IrisFlowerClassification)
 
@@ -124,7 +131,7 @@ Through this project, I strengthened my understanding of:
 
 **Simran Bhasin**
 
-📧 Email: [simranbhasin310@gmail.com](mailto:simranbhasin310@gmail.com)
+📧 Email: **[simranbhasin310@gmail.com](mailto:simranbhasin310@gmail.com)**
 
 💼 LinkedIn: [linkedin.com/in/simranbhasin310](https://www.linkedin.com/in/simranbhasin310)
 
