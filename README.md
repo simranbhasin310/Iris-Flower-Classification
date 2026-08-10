@@ -131,7 +131,7 @@ Through this project, I strengthened my understanding of:
 
 **Simran Bhasin**
 
-📧 Email: **[simranbhasin310@gmail.com](mailto:simranbhasin310@gmail.com)**
+📧 Email: **simranbhasin310@gmail.com**
 
 💼 LinkedIn: [linkedin.com/in/simranbhasin310](https://www.linkedin.com/in/simranbhasin310)
 
