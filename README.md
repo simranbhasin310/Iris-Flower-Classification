@@ -1,109 +1,147 @@
-# 🌸 OIBSIP – Data Science Internship Projects
+# 🌸 Iris Flower Classification
 
-Welcome to my **Oasis Infobyte Internship Program (OIBSIP)** repository.
+<div align="center">
 
-This repository contains my Data Science internship projects, demonstrating practical skills in **Python, Data Analysis, Data Visualization, Machine Learning, and Model Evaluation**.
+### Iris Flower Classification Using Machine Learning
+
+**A Machine Learning Project | Python | Scikit-learn**
+
+Classifying Iris flowers into three species using Machine Learning algorithms and exploratory data analysis.
+
+<br>
+
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
+
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Simran%20Bhasin-blue?logo=linkedin)](https://www.linkedin.com/in/simranbhasin310/)
+[![GitHub](https://img.shields.io/badge/GitHub-simranbhasin310-black?logo=github)](https://github.com/simranbhasin310)
+
+</div>
 
 ---
 
-## 📂 Projects
+## 📌 Project Overview
 
-### 🌸 Data Science Task 1 – Iris Flower Classification
+This project focuses on building Machine Learning classification models to predict the species of Iris flowers based on their sepal and petal measurements.
 
-A Machine Learning classification project that predicts the species of Iris flowers based on sepal and petal measurements.
+The project uses the classic Iris Dataset and explores different classification algorithms to compare their performance and identify the best-performing model.
 
-### 🎯 Project Objective
+## 🎯 Project Objective
 
-The objective of this project is to build and evaluate Machine Learning classification models that can accurately classify Iris flowers into three species:
+The main objective is to classify Iris flowers into three species:
 
-* Setosa
-* Versicolor
-* Virginica
+- Setosa
+- Versicolor
+- Virginica
 
-### 📊 Dataset
+The classification is performed using four numerical features: Sepal Length, Sepal Width, Petal Length, and Petal Width.
 
-* **Dataset:** Iris Dataset
-* **Observations:** 150
-* **Features:** 4 numerical features
-* **Target Classes:** 3
-* **Training Samples:** 120
-* **Testing Samples:** 30
+## 📊 Dataset Information
 
-### 🛠️ Technologies Used
+| Dataset Details | Information |
+|---|---|
+| Dataset | Iris Dataset |
+| Total Observations | 150 |
+| Numerical Features | 4 |
+| Target Classes | 3 |
+| Training Samples | 120 |
+| Testing Samples | 30 |
 
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Scikit-learn
-* Jupyter Notebook
+### Dataset Features
 
-### 🤖 Machine Learning Models
+- Sepal Length
+- Sepal Width
+- Petal Length
+- Petal Width
 
-The following classification models were implemented:
+### Target Classes
 
-* Logistic Regression
-* Random Forest Classifier
+- Setosa
+- Versicolor
+- Virginica
 
-### 🏆 Model Performance
+## 🛠️ Technologies & Tools
 
-The implemented models achieved the following accuracy:
+| Technology | Purpose |
+|---|---|
+| Python | Programming Language |
+| Pandas | Data Manipulation |
+| NumPy | Numerical Operations |
+| Matplotlib | Data Visualization |
+| Seaborn | Statistical Visualization |
+| Scikit-learn | Machine Learning |
+| Jupyter Notebook | Development Environment |
 
-* **Logistic Regression:** 96.67%
-* **Random Forest:** 90.00%
+## 🔍 Project Workflow
 
-🏆 **Best Model: Logistic Regression**
+1. Data Loading and Understanding
+2. Data Cleaning and Preprocessing
+3. Exploratory Data Analysis (EDA)
+4. Data Visualization
+5. Train-Test Split
+6. Model Building and Training
+7. Model Evaluation
+8. Accuracy Comparison
+9. Confusion Matrix Analysis
+10. Feature Analysis
 
-Logistic Regression achieved the highest accuracy of **96.67%** and was selected as the best-performing model.
+## 🤖 Machine Learning Models
 
-The model correctly classified **29 out of 30 test samples**.
+The following classification algorithms were implemented:
 
-### 🔍 Key Analysis
+- **Logistic Regression**
+- **Random Forest Classifier**
 
-The project includes:
+## 🏆 Model Performance
 
-* Data Cleaning
-* Exploratory Data Analysis (EDA)
-* Data Visualization
-* Train-Test Split
-* Machine Learning Model Training
-* Model Evaluation
-* Accuracy Comparison
-* Confusion Matrix Analysis
-* Feature Selection
+The models achieved the following accuracy scores:
 
-Based on the analysis, **Petal Length** and **Petal Width** were identified as the most discriminative features for distinguishing the Iris species.
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | 96.67% |
+| Random Forest Classifier | 90.00% |
 
-### 📈 Project Visualizations
+### Best Performing Model: Logistic Regression
 
-The project includes the following visualizations:
+Logistic Regression achieved the highest accuracy of **96.67%**, correctly classifying 29 out of 30 test samples.
 
-#### 🔹 Iris Feature Pairplot
+## 📈 Project Visualizations
+
+### 1. Iris Feature Pairplot
 
 ![Iris Feature Pairplot](./images/pairplot.png)
 
-#### 🔹 Logistic Regression Confusion Matrix
+### 2. Logistic Regression Confusion Matrix
 
 ![Logistic Regression Confusion Matrix](./images/logistic_confusion_matrix.png)
 
-#### 🔹 Random Forest Confusion Matrix
+### 3. Random Forest Confusion Matrix
 
 ![Random Forest Confusion Matrix](./images/random_forest_confusion_matrix.png)
 
-#### 🔹 Model Accuracy Comparison
+### 4. Model Accuracy Comparison
 
 ![Model Accuracy Comparison](./images/model_accuracy_comparison.png)
 
+## 💡 Key Insights
 
-### 📁 Project Structure
+- Petal Length and Petal Width are highly useful features for distinguishing the three Iris species.
+- Logistic Regression achieved better accuracy than Random Forest on the test dataset.
+- Exploratory Data Analysis helped identify patterns and relationships between flower measurements.
+- Confusion matrices helped evaluate the classification performance of both models.
+
+## 📁 Project Structure
 
 ```text
-OIBSIP/
+Iris-Flower-Classification/
 │
-├── DataScience-Task1-IrisFlowerClassification/
+├── Iris-Classification/
 │   ├── Iris_Flower_Classification.ipynb
-│   ├── README.md
 │   └── requirements.txt
 │
 ├── images/
@@ -115,52 +153,31 @@ OIBSIP/
 └── README.md
 ```
 
-### 🔗 View Project
+## 📚 Skills Demonstrated
 
-👉 [Iris Flower Classification](./DataScience-Task1-IrisFlowerClassification)
+- Python Programming
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis
+- Data Visualization
+- Machine Learning
+- Classification Algorithms
+- Model Training and Evaluation
+- Confusion Matrix Analysis
+- Model Performance Comparison
+- Feature Analysis
 
----
-
-## 📚 Learning Outcomes
-
-Through this project, I strengthened my understanding of:
-
-* Machine Learning classification workflows
-* Exploratory Data Analysis
-* Data Visualization
-* Train-Test Splitting
-* Classification Algorithms
-* Model Evaluation
-* Confusion Matrix Interpretation
-* Model Comparison
-* Feature Selection
-* Python Programming
-* Scikit-learn
-
----
-
-## 👩‍💻 Author
+## 👩‍💻 About the Author
 
 **Simran Bhasin**
 
-📧 Email: **simranbhasin310@gmail.com**
-
-💼 LinkedIn: [linkedin.com/in/simranbhasin310](https://www.linkedin.com/in/simranbhasin310)
-
-🐙 GitHub: [github.com/simranbhasin310](https://github.com/simranbhasin310)
-
-🌐 Portfolio: [Simran Bhasin Portfolio](https://github.com/simranbhasin310/SimranBhasin310.github.io)
+- **LinkedIn:** [Simran Bhasin](https://www.linkedin.com/in/simranbhasin310/)
+- **GitHub:** [simranbhasin310](https://github.com/simranbhasin310)
+- **Portfolio:** [My Portfolio](https://simranbhasin310.github.io/)
 
 ---
 
-## ⭐ About OIBSIP
+<div align="center">
 
-This repository contains project work completed during the **Oasis Infobyte Internship Program**.
+⭐ If you found this project interesting, consider giving the repository a star.
 
-The projects are created for **learning, practical experience, internship evaluation, and portfolio development**.
-
----
-
-## 📜 License
-
-This repository is created for educational and internship purposes.
+</div>
