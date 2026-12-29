@@ -167,6 +167,8 @@ Iris-Flower-Classification/
 
 **Simran Bhasin**
 
+BCA Graduate | Data Analyst | Data Science & Machine Learning
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Simran%20Bhasin-blue?logo=linkedin)](https://www.linkedin.com/in/simranbhasin310/)
 [![GitHub](https://img.shields.io/badge/GitHub-simranbhasin310-black?logo=github)](https://github.com/simranbhasin310)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-purple?logo=googlechrome&logoColor=white)](https://simranbhasin310.github.io/)
