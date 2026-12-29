@@ -168,11 +168,13 @@ Iris-Flower-Classification/
 
 ## 👩‍💻 About the Author
 
+<div align="center">
+
 **Simran Bhasin**
 
-- **LinkedIn:** [Simran Bhasin](https://www.linkedin.com/in/simranbhasin310/)
-- **GitHub:** [simranbhasin310](https://github.com/simranbhasin310)
-- **Portfolio:** [My Portfolio](https://simranbhasin310.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Simran%20Bhasin-blue?logo=linkedin)](https://www.linkedin.com/in/simranbhasin310/)
+[![GitHub](https://img.shields.io/badge/GitHub-simranbhasin310-black?logo=github)](https://github.com/simranbhasin310)
+[Portfolio](https://simranbhasin310.github.io/)
 
 ---
 
