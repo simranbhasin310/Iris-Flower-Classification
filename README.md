@@ -16,11 +16,6 @@ Classifying Iris flowers into three species using Machine Learning algorithms an
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Simran%20Bhasin-blue?logo=linkedin)](https://www.linkedin.com/in/simranbhasin310/)
-[![GitHub](https://img.shields.io/badge/GitHub-simranbhasin310-black?logo=github)](https://github.com/simranbhasin310)
-
 </div>
 
 ---
